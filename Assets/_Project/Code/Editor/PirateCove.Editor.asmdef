@@ -1,0 +1,23 @@
+{
+    "name": "PirateCove.Editor",
+    "rootNamespace": "PirateCove.Editor",
+    "references": [
+        "PirateCove.Core",
+        "SlotKit.Core",
+        "Framework.Animation",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "PirateCove.Game"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

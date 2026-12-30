@@ -1,0 +1,29 @@
+{
+    "name": "PirateCove.Tests.EditMode",
+    "rootNamespace": "PirateCove.Tests.EditMode",
+    "references": [
+        "PirateCove.Core",
+        "SlotKit.Core",
+        "Framework.Animation",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "PirateCove.Game"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

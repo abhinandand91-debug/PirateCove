@@ -1,0 +1,26 @@
+{
+    "name": "PirateCove.Tests.PlayMode",
+    "rootNamespace": "PirateCove.Tests.PlayMode",
+    "references": [
+        "PirateCove.Core",
+        "SlotKit.Core",
+        "Framework.Animation",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "UnityEngine.TestRunner",
+        "PirateCove.Game"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

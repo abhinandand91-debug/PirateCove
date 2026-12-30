@@ -1,0 +1,16 @@
+{
+    "name": "PirateCove.Core",
+    "rootNamespace": "PirateCove.Core",
+    "references": [
+        "SlotKit.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

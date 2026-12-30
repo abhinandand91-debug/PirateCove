@@ -1,0 +1,17 @@
+* text=auto
+
+# Unity text files
+*.cs text diff=csharp
+*.meta text eol=lf
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.mat text eol=lf
+*.asmdef text eol=lf
+
+# Binary files
+*.png binary
+*.hdr binary
+*.fbx binary
+*.blend binary
+*.ttf binary
